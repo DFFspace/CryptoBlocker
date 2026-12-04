@@ -1,3 +1,8 @@
+*.inc
+*.n0n
+n0n_READ_ME.txt
+.umc16h
+readme gentleman.txt
 *.AOQIN
 HELP-SUPPORT.txt
 *.black_lotus
