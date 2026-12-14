@@ -1,3 +1,5 @@
+*.skat*
+*.gorgona
 *.inc
 *.n0n
 n0n_READ_ME.txt
