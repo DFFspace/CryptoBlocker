@@ -1,3 +1,5 @@
+*.SOL*
+*.[*].[bineszombie@outlook.com].bines
 *.skat*
 *.gorgona
 *.inc
