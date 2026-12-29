@@ -1,3 +1,4 @@
+*.chelock*
 *.shq
 *.venice
 READ_ME_TO_RECOVER.txt
